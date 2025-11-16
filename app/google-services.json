@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1057620565302",
+    "project_id": "onlinemedicineadvisor2",
+    "storage_bucket": "onlinemedicineadvisor2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1057620565302:android:4eba790ad85dd326bfa797",
+        "android_client_info": {
+          "package_name": "com.example.onlinemedicineadvisor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADlCy6ZU-GmGYcLGEQNUGbT1NUQEcl1VI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
